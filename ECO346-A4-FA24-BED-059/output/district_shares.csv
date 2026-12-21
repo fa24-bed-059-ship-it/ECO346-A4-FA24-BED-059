@@ -1,0 +1,127 @@
+dist_code,pslm_name,share,n_households,n_with_fies,small_sample,class_quantile,class_jenks,pslm_prov
+101,abbottabad,6.396,122,121,False,2,1,1.000
+102,bajur,8.601,107,107,False,2,2,1.000
+103,bannu,7.490,95,92,False,2,1,1.000
+104,batagram,17.592,72,70,False,4,3,1.000
+105,bunair,7.105,78,72,False,2,1,1.000
+106,charsada,11.036,157,152,False,3,2,1.000
+107,chitral,6.020,79,79,False,1,1,1.000
+108,d. i. khan,8.648,145,140,False,2,2,1.000
+109,hangu,2.240,87,85,False,1,1,1.000
+110,haripur,8.731,132,131,False,2,2,1.000
+111,karak,8.709,100,93,False,2,2,1.000
+112,khyber,0.663,122,122,False,1,1,1.000
+113,kohat,15.380,91,91,False,4,3,1.000
+114,kohistan,16.035,147,138,False,4,3,1.000
+115,kurram,3.231,65,65,False,1,1,1.000
+116,lakki marwat,6.101,73,69,False,1,1,1.000
+117,lower dir,20.361,170,168,False,4,3,1.000
+118,malakand,5.564,82,82,False,1,1,1.000
+119,mansehra,2.141,144,143,False,1,1,1.000
+120,mardan,10.436,176,172,False,3,2,1.000
+121,mohmand,17.160,61,58,False,4,3,1.000
+122,north waziristan,4.260,74,73,False,1,1,1.000
+123,nowshera,8.314,143,129,False,2,2,1.000
+124,orakzai,1.014,52,50,False,1,1,1.000
+125,peshawar,6.774,308,301,False,2,1,1.000
+126,shangla,1.635,58,58,False,1,1,1.000
+127,south waziristan,21.057,65,64,False,4,3,1.000
+128,swabi,3.907,158,153,False,1,1,1.000
+129,swat,11.795,132,131,False,3,2,1.000
+130,tank,28.792,55,54,False,5,4,1.000
+131,tor garh,12.357,53,50,False,3,2,1.000
+132,upper dir,11.723,155,154,False,3,2,1.000
+201,attock,2.726,209,207,False,1,1,2.000
+202,bahawalnagar,22.757,296,292,False,5,3,2.000
+203,bahawalpur,13.502,390,387,False,3,2,2.000
+204,bhakhar,11.595,192,186,False,3,2,2.000
+205,chakwal,8.647,177,173,False,2,2,2.000
+206,chiniot,12.369,158,158,False,3,2,2.000
+207,d. g. khan,20.606,190,188,False,4,3,2.000
+208,faisalabad,7.212,597,589,False,2,1,2.000
+209,gujranwala,9.719,368,351,False,2,2,2.000
+210,gujrat,2.011,255,243,False,1,1,2.000
+211,hafizabad,6.367,153,150,False,1,1,2.000
+212,islamabad,6.552,165,162,False,2,1,2.000
+213,jehlum,10.344,158,155,False,3,2,2.000
+214,jhang,21.620,261,254,False,5,3,2.000
+215,kasur,27.627,322,312,False,5,4,2.000
+216,khanewal,22.212,267,263,False,5,3,2.000
+217,khushab,7.891,161,156,False,2,2,2.000
+218,lahore,13.804,706,638,False,3,2,2.000
+219,layyah,41.037,80,80,False,5,5,2.000
+220,lodhran,21.728,161,151,False,5,3,2.000
+221,mandi bahauddin,9.326,142,138,False,2,2,2.000
+222,mianwali,7.404,174,168,False,2,1,2.000
+223,multan,10.394,418,413,False,3,2,2.000
+224,muzaffar garh,20.847,384,377,False,4,3,2.000
+225,nankana sahib,14.475,141,129,False,4,2,2.000
+226,narowal,13.658,188,186,False,3,2,2.000
+227,okara,2.253,184,181,False,1,1,2.000
+228,pakpattan,2.180,202,193,False,1,1,2.000
+229,rahim yar khan,14.124,299,295,False,3,2,2.000
+230,rajanpur,14.326,160,159,False,3,2,2.000
+231,rawalpindi,8.235,530,522,False,2,2,2.000
+232,sahiwal,2.945,249,239,False,1,1,2.000
+233,sargodha,12.773,336,332,False,3,2,2.000
+234,sheikhupura,11.376,316,309,False,3,2,2.000
+235,sialkot,9.675,216,215,False,2,2,2.000
+236,t.t. singh,13.748,198,195,False,3,2,2.000
+237,vehari,8.096,194,192,False,2,2,2.000
+301,badin,21.391,160,152,False,5,3,3.000
+302,dadu,25.335,104,104,False,5,4,3.000
+303,ghotki,12.568,178,176,False,3,2,3.000
+304,hyderabad,14.315,232,213,False,3,2,3.000
+305,jacobabad,9.295,122,112,False,2,2,3.000
+306,jamshoro,28.053,85,82,False,5,4,3.000
+307,karachi central,9.535,321,303,False,2,2,3.000
+308,karachi east,6.871,281,261,False,2,1,3.000
+309,karachi malir,6.024,153,141,False,1,1,3.000
+310,karachi south,5.319,211,202,False,1,1,3.000
+311,karachi west,8.854,261,240,False,2,2,3.000
+312,kashmore,31.972,91,91,False,5,4,3.000
+313,khairpur,29.857,232,231,False,5,4,3.000
+314,korangi,5.794,164,156,False,1,1,3.000
+315,larkana,17.657,166,165,False,4,3,3.000
+316,matiari,20.360,80,75,False,4,3,3.000
+317,mir pur khas,4.730,162,128,False,1,1,3.000
+318,nowshero feroze,8.250,136,135,False,2,2,3.000
+319,sanghar,12.302,165,159,False,3,2,3.000
+320,shahdadkot,27.588,127,123,False,5,4,3.000
+321,shaheed banazir abad,16.855,165,162,False,4,3,3.000
+322,shikarpur,21.316,118,116,False,5,3,3.000
+323,sujawal,16.010,94,94,False,4,3,3.000
+324,sukkur,14.798,134,132,False,4,2,3.000
+325,tando allah yar,18.885,88,86,False,4,3,3.000
+326,tando muhammad khan,18.051,103,101,False,4,3,3.000
+327,tharparkar,11.283,131,122,False,3,2,3.000
+328,thatta,18.390,120,107,False,4,3,3.000
+329,umer kot,15.903,94,86,False,4,3,3.000
+401,awaran,58.785,46,45,True,5,5,4.000
+402,barkhan,49.858,64,64,False,5,5,4.000
+404,dera bugti,31.857,69,69,False,5,4,4.000
+405,duki,18.955,37,37,True,4,3,4.000
+406,gwadar,2.146,49,47,True,1,1,4.000
+407,harnai,10.027,55,53,False,3,2,4.000
+408,jaffarabad,41.104,79,79,False,5,5,4.000
+410,kachhi/ bolan,23.868,64,64,False,5,4,4.000
+411,kalat,23.029,80,78,False,5,3,4.000
+412,kech/turbat,10.870,89,87,False,3,2,4.000
+413,kharan,15.331,71,61,False,4,3,4.000
+414,khuzdar,27.087,96,95,False,5,4,4.000
+415,kohlu,2.337,44,41,True,1,1,4.000
+416,lasbela,5.471,43,43,True,1,1,4.000
+417,loralai,20.987,67,66,False,4,3,4.000
+418,mastung,18.954,62,62,False,4,3,4.000
+420,nasirabad/ tamboo,37.664,79,73,False,5,5,4.000
+421,nushki,17.079,52,51,False,4,3,4.000
+423,pishin,20.968,130,128,False,4,3,4.000
+424,qilla abdullah,26.734,71,69,False,5,4,4.000
+425,qilla saifullah,3.167,62,62,False,1,1,4.000
+426,quetta,21.270,189,183,False,5,3,4.000
+427,shaheed sikandar abad,13.489,37,37,True,3,2,4.000
+428,sherani,1.867,26,26,True,1,1,4.000
+429,sibbi,16.423,76,76,False,4,3,4.000
+430,sohbatpur,26.823,50,50,False,5,4,4.000
+431,washuk,13.166,67,66,False,3,2,4.000
+433,ziarat,8.648,69,67,False,2,2,4.000
