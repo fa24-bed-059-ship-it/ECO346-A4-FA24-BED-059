@@ -65,7 +65,7 @@ Upper bounds: quantile **6.37, 9.72, 14.33, 21.06, 58.78**; Fisher-Jenks **7.49,
 
 **2.2** *Why the two maps look so different, and which one to publish for a reader who wants to know where food insecurity is severe (max 80 words):*
 
-> _Write your answer here in your own words._
+>The quantile map puts about 25 districts in each class. Since a few districts are very high, the top class stretches from 21.1% to 58.8%, and 50 districts end up in the two darkest colours. Fisher-Jenks breaks at natural gaps, so only 5 districts are in the darkest class (32% to 58.8%). For a reader asking where it is severe, I'd publish Fisher-Jenks because it picks out the truly severe districts instead of making half the country dark.
 
 ---
 
@@ -88,7 +88,7 @@ Upper bounds: quantile **6.37, 9.72, 14.33, 21.06, 58.78**; Fisher-Jenks **7.49,
 
 **3.3** *What the province map hides; name at least one district the province average misrepresents (max 80 words):*
 
-> _Write your answer here in your own words._
+>The province map gives one colour to a whole province, so it hides the big differences between districts inside it. On the same 0 to 60 scale, every province looks fairly pale (9.0% to 20.9%). For example, Layyah in Punjab has 41.0% food-insecure households, more than three times Punjab's 12.7%. Khairpur in Sindh is at 29.9% against Sindh's 13.8%. Balochistan's 20.9% average also hides very low districts like Gwadar (2.1%).
 
 ---
 
@@ -105,7 +105,7 @@ Upper bounds: quantile **6.37, 9.72, 14.33, 21.06, 58.78**; Fisher-Jenks **7.49,
 
 **4.2** *Is the estimate reliable enough to be coloured like every other district, and what should a reader be told (max 80 words)?*
 
-> _Write your answer here in your own words._
+>Okara's share is 2.25% from 184 households, well above the 50-household cut-off, so I think it is reliable enough to colour like the other districts. Still, the share comes from only 4 food-insecure households in the sample, and a rough 95% range is about 0.1% to 4.4%. Even at 4.4% it stays in the lowest class in both maps. Readers should be told it is a survey estimate with a margin of roughly 2 percentage points either way.
 
 ---
 
@@ -113,14 +113,13 @@ Upper bounds: quantile **6.37, 9.72, 14.33, 21.06, 58.78**; Fisher-Jenks **7.49,
 
 **Three weaknesses of the quantile map (Chapter 7 checklist):**
 
-1. _Weakness 1 (classification): write in your own words._
-2. _Weakness 2 (sample sizes): write in your own words._
-3. _Weakness 3: write in your own words._
-
+1. _Weakness 1 (classification):Classification: the quantile classes have very different widths. The top class covers 21.1% to 58.8%, so Awaran (58.8%) gets the same colour as a district at 21%, and the legend doesn't show this. 
+2. _Weakness 2 (sample sizes): Sample size: seven districts have fewer than 50 households (Sherani only 26). They are still coloured with the same confidence as Lahore, which has 706 households. Some of the most extreme values come from these small samples, and the map shows no uncertainty at all.
+3. _Weakness 3:Area vs people: large, thinly populated Balochistan districts like Awaran take up most of the map. Dense districts like Lahore or Karachi Central are tiny, so the map shows land rather than households. 
 **Redesign:** a funnel plot of every district's share against its number of households. `figures/q5_redesign_funnel_plot.svg`
 
 ![Q5 redesign](figures/q5_redesign_funnel_plot.svg)
 
 *What the redesign shows that the original hides, and what it gives up (max 150 words):*
 
-> _Write your answer here in your own words._
+> My redesign is a funnel plot. Each dot is a district, with its number of households on the x-axis and its food-insecurity share on the y-axis. The curved lines show how far a district could be from the national average (12.9%) just by chance, given its sample size. This shows what the map hides: how much each number can be trusted. Awaran's 58.8% comes from only 46 households, while Layyah (41%, 80 households) and Khairpur (29.9%, 232 households) sit far above the limits, so they are real hot spots. Okara is clearly below the average, so its low value is believable. 60 of 126 districts fall outside the 95% limits, far more than chance would give, so most differences are real. What it gives up is geography: you can't see where districts are or spot regional clusters, and the limits ignore the survey's clustering.
